@@ -48,7 +48,7 @@ Input Layer (784) → Hidden Layer (128) → Hidden Layer (64) → Output Layer 
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/mnist-digit-recognizer.git
+   git clone https://github.com/pawan941394/mnist-digit-recognizer.git
    cd mnist-digit-recognizer
    ```
 
